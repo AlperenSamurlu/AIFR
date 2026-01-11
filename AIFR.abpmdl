@@ -1,0 +1,101 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.1.0",
+      "isInstalled": true
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "AIFR.Application": {
+      "path": "src/AIFR.Application/AIFR.Application.abppkg",
+      "folder": "src"
+    },
+    "AIFR.Application.Tests": {
+      "path": "test/AIFR.Application.Tests/AIFR.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "AIFR.Domain.Shared": {
+      "path": "src/AIFR.Domain.Shared/AIFR.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "AIFR.Application.Contracts": {
+      "path": "src/AIFR.Application.Contracts/AIFR.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "AIFR.HttpApi": {
+      "path": "src/AIFR.HttpApi/AIFR.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "AIFR.HttpApi.Client": {
+      "path": "src/AIFR.HttpApi.Client/AIFR.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "AIFR.EntityFrameworkCore.Tests": {
+      "path": "test/AIFR.EntityFrameworkCore.Tests/AIFR.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "AIFR.EntityFrameworkCore": {
+      "path": "src/AIFR.EntityFrameworkCore/AIFR.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "AIFR.TestBase": {
+      "path": "test/AIFR.TestBase/AIFR.TestBase.abppkg",
+      "folder": "test"
+    },
+    "AIFR.Domain.Tests": {
+      "path": "test/AIFR.Domain.Tests/AIFR.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "AIFR.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/AIFR.HttpApi.Client.ConsoleTestApp/AIFR.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "AIFR.DbMigrator": {
+      "path": "src/AIFR.DbMigrator/AIFR.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "AIFR.HttpApi.Host": {
+      "path": "src/AIFR.HttpApi.Host/AIFR.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "AIFR.Domain": {
+      "path": "src/AIFR.Domain/AIFR.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+
+<div class="home-container">
+  <h1 class="title">👋 Welcome {{ userName }}!</h1>
+  <p class="subtitle">What shall we cook today? You can start with an option below.</p>
+
+  <div class="button-group">
+    <a routerLink="/explore" class="card-button explore">🍽️ Discover Random Recipe</a>
+    <a routerLink="/favorites" class="card-button favorites">⭐ My Favorites</a>
+    <a routerLink="/search" class="card-button search">🔍 Food Search</a>
+    <a routerLink="/recommendations" class="card-button recommend">🤖 Suggest Me</a>
+  </div>
+
+  <blockquote class="quote">
+    “{{ quoteOfTheDay }}” 🍳
+  </blockquote>
+</div>

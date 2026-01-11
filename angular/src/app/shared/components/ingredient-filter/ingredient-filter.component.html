@@ -1,0 +1,67 @@
+<div class="ingredient-filter">
+  <div class="filter-header">
+    <h5>Materials</h5>
+    <button 
+      *ngIf="selectedIngredients.length > 0" 
+      class="btn btn-sm btn-link" 
+      (click)="clearSelection()">
+      Clear
+    </button>
+  </div>
+
+  <!-- Search Input -->
+  <div class="search-box mb-3">
+    <input 
+      type="text" 
+      class="form-control" 
+      placeholder="Search ingredients..."
+      [(ngModel)]="searchQuery"
+      (ngModelChange)="onSearchQueryChange()"
+      [disabled]="isLoading">
+  </div>
+
+  <!-- Selected Ingredients -->
+  <div *ngIf="selectedIngredients.length > 0" class="selected-ingredients mb-3">
+    <div class="badge-container">
+      <span 
+        *ngFor="let ingredient of selectedIngredients" 
+        class="badge bg-primary me-1 mb-1">
+        {{ ingredient }}
+        <button 
+          type="button" 
+          class="btn-close btn-close-white ms-1" 
+          (click)="removeSelectedIngredient(ingredient)"
+          style="font-size: 0.6rem; padding: 0.1rem;">
+        </button>
+      </span>
+    </div>
+  </div>
+
+  <!-- Loading -->
+  <div *ngIf="isLoading" class="text-center">
+    <div class="spinner-border spinner-border-sm" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+  </div>
+
+  <!-- Search Results -->
+  <div class="ingredients-list" *ngIf="!isLoading && ingredients.length > 0">
+    <div 
+      *ngFor="let ingredient of ingredients" 
+      class="ingredient-item"
+      [class.selected]="isSelected(ingredient)"
+      (click)="toggleIngredient(ingredient)">
+      <span class="ingredient-name">{{ ingredient }}</span>
+    </div>
+  </div>
+
+  <!-- No Results -->
+  <div *ngIf="!isLoading && !isWaitingForDebounce && ingredients.length === 0 && searchQuery.trim().length >= 2">
+    No results found
+  </div>
+
+  <!-- Selected Count -->
+  <div class="selected-count" *ngIf="selectedIngredients.length > 0">
+    {{ selectedIngredients.length }} materials selected
+  </div>
+</div>

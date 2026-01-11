@@ -1,0 +1,15 @@
+<div class="favorites-container">
+  <h2>⭐ My Favorite Recipes</h2>
+
+  <div *ngIf="favoriteRecipes.length === 0" class="empty-message">
+     You don't have any favorite recipes.
+  </div>
+
+  <div class="recipe-list">
+    <app-recipe-card
+      *ngFor="let recipe of favoriteRecipes"
+      [recipe]="recipe"
+      (removeFavorite)="removeFromFavorites($event)">
+    </app-recipe-card>
+  </div>
+</div>

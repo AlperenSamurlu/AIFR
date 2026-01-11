@@ -1,0 +1,16 @@
+<div class="filter-panel-wrapper">
+  <button class="filter-toggle-btn" (click)="togglePanel()">
+    <i class="bi bi-funnel-fill"></i>
+    <span>Filters</span>
+    <span *ngIf="activeFiltersCount > 0" class="badge bg-primary rounded-pill ms-2">
+      {{ activeFiltersCount }}
+    </span>
+    <i class="bi" [class.bi-chevron-down]="!isOpen" [class.bi-chevron-up]="isOpen"></i>
+  </button>
+
+  <div class="filter-dropdown" [class.show]="isOpen">
+    <ng-content></ng-content>
+  </div>
+
+  <div class="filter-backdrop" *ngIf="isOpen" (click)="closePanel()"></div>
+</div>

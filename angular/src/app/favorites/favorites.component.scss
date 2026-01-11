@@ -1,0 +1,20 @@
+.favorites-container {
+  text-align: center;
+  padding: 2rem;
+
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .empty-message {
+    font-style: italic;
+    color: #777;
+  }
+
+  .recipe-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+  }
+}

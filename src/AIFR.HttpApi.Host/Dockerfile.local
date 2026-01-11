@@ -1,0 +1,9 @@
+FROM mcr.microsoft.com/dotnet/aspnet:9.0
+USER app
+WORKDIR /app
+EXPOSE 8080
+
+
+COPY --chown=app:app ./publish .
+
+ENTRYPOINT ["dotnet", "AIFR.HttpApi.Host.dll"]

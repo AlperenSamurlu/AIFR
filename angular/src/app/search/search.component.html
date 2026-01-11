@@ -1,0 +1,65 @@
+<div class="search-container">
+  <!-- Search Header -->
+  <div class="text-center mb-4">
+    <h1 class="mb-3">🔍 Search Recipe</h1>
+    
+    <div class="row justify-content-center align-items-center g-3">
+      <!-- Filter Panel - 2 columns -->
+      <div class="col-auto">
+        <app-filter-panel [activeFiltersCount]="selectedIngredients.length">
+          <app-ingredient-filter 
+            [initialSelectedIngredients]="selectedIngredients"
+            (ingredientsSelected)="onIngredientsSelected($event)">
+          </app-ingredient-filter>
+        </app-filter-panel>
+      </div>
+
+      <!-- Search Input - 6 columns (half of 12) -->
+      <div class="col-12 col-md-6">
+        <div class="input-group">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="For example: pizza, pasta, chicken..."
+            [(ngModel)]="query"
+            (keyup.enter)="search()"
+            [disabled]="isLoading">
+          
+          <button 
+            class="btn btn-primary" 
+            (click)="search()" 
+            [disabled]="isLoading || !query.trim()">
+            {{ isLoading ? 'Searching...' : 'Search' }}
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading -->
+  <div *ngIf="isLoading" class="text-center my-5">
+    <div class="spinner mb-3"></div>
+    <p class="text-muted">Searching for recipes...</p>
+  </div>
+
+  <!-- No Results -->
+  <div *ngIf="noResults && !isLoading" class="text-center my-5">
+    <h3 class="text-danger"> No Results Found</h3>
+    <p class="text-muted">No recipe found for "{{ query }}"</p>
+  </div>
+
+  <!-- Results -->
+  <div *ngIf="recipes.length > 0 && !isLoading">
+    <h2 class="mb-3">{{ recipes.length }} recipes found</h2>
+    
+    <div class="recipe-grid">
+      <app-recipe-card
+        *ngFor="let recipe of recipes"
+        [recipe]="convertToRecipeDto(recipe)"
+        [showAddButton]="true"
+        [isAdded]="isAdded(recipe.id)"
+        (addToFavorites)="addToFavorites($event)">
+      </app-recipe-card>
+    </div>
+  </div>
+</div>

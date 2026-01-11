@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\common.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>AIFR</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AIFR.Domain\AIFR.Domain.csproj" />
+    <ProjectReference Include="..\AIFR.Application.Contracts\AIFR.Application.Contracts.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Dapper" Version="2.1.66" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Http" Version="9.0.4" />
+    <PackageReference Include="Volo.Abp.AspNetCore.Mvc" Version="9.1.2" />
+    <PackageReference Include="Volo.Abp.PermissionManagement.Application" Version="9.1.0" />
+    <PackageReference Include="Volo.Abp.FeatureManagement.Application" Version="9.1.0" />
+    <PackageReference Include="Volo.Abp.SettingManagement.Application" Version="9.1.0" />
+    <PackageReference Include="Volo.Abp.Account.Application" Version="9.1.0" />
+    <PackageReference Include="Volo.Abp.Identity.Application" Version="9.1.0" />
+    <PackageReference Include="Volo.Abp.TenantManagement.Application" Version="9.1.0" />
+  </ItemGroup>
+
+</Project>

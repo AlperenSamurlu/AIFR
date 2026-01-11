@@ -1,0 +1,43 @@
+.explore-container {
+    max-width: 1400px;
+    margin: 2rem auto;
+    text-align: center;
+    padding: 1rem;
+  
+    .recipe-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+  }
+  
+  .btn-primary {
+    padding: 0.5rem 2rem;
+    font-size: 1rem;
+  }
+  
+  .spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #6c63ff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto;
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  @media (max-width: 768px) {
+    .explore-container {
+      padding: 0.5rem;
+    }
+    
+    .recipe-list {
+      grid-template-columns: 1fr;
+    }
+  }

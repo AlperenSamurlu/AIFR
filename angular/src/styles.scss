@@ -1,0 +1,55 @@
+/* You can add global styles to this file, and also import other style files */
+
+
+:root .lpx-brand-logo {
+  --lpx-logo: url('/assets/images/logo/logo3/logo3.svg');
+  --lpx-logo-icon: url('/assets/images/logo/logo3/logo3noword_40x40.svg');
+}
+
+:root {
+  --lpx-theme-light-bg: url('/assets/images/login/login-bg-img-light.svg');
+  --lpx-theme-dim-bg: url('/assets/images/login/login-bg-img-dim.svg');
+  --lpx-theme-dark-bg: url('/assets/images/login/login-bg-img-dark.svg');
+
+  .abp-logo {
+    background-repeat: no-repeat;
+  }
+  
+}
+
+
+
+.lpx-content {
+  padding: 0 !important;
+}
+
+
+
+.lpx-content-container {
+  background-image: url('/assets/images/home.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.lpx-topbar {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+.lpx-topbar-container {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: transparent;
+}
+
+.user-menu lpx-icon:first-child {
+  display: none !important;
+}
